@@ -152,10 +152,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/rahulvishwakarma123/Leetcode_questions/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [2076-process-restricted-friend-requests](https://github.com/rahulvishwakarma123/Leetcode_questions/tree/master/2076-process-restricted-friend-requests) |
 | [2421-number-of-good-paths](https://github.com/rahulvishwakarma123/Leetcode_questions/tree/master/2421-number-of-good-paths) |
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/rahulvishwakarma123/Leetcode_questions/tree/master/2076-process-restricted-friend-requests) |
 | [2421-number-of-good-paths](https://github.com/rahulvishwakarma123/Leetcode_questions/tree/master/2421-number-of-good-paths) |
 ## Sorting
 |  |
